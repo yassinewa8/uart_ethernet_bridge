@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Mon Apr 13 00:56:29 2026
+Quartus Prime Version : 23.1std.1 Build 993 05/14/2024 SC Lite Edition
+Revision Name : ledtest
+Top-level Entity Name : top
+Family : Cyclone 10 LP
+Total logic elements : 405
+    Total combinational functions : 272
+    Dedicated logic registers : 300
+Total registers : 300
+Total pins : 18
+Total virtual pins : 0
+Total memory bits : 4,096
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 2

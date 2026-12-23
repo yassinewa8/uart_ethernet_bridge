@@ -1,0 +1,64 @@
+# Wave view layout (NVC Studio). Safe to edit or delete.
+version = 1
+
+[view]
+start_fs = 800091641.8508413
+fs_per_pixel = 6035970.222615013
+
+[cursors]
+primary = "2305 ns"
+
+[[row]]
+kind = "signal"
+path = "uart_rx_tb.uut.clk"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "uart_rx_tb.uut.rst"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "uart_rx_tb.uut.uart_rx"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "uart_rx_tb.uut.uart_rx_data"
+radix = "hex"
+
+[[row]]
+kind = "signal"
+path = "uart_rx_tb.uut.uart_rx_valid"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "uart_rx_tb.uut.uart_rx_err"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "uart_rx_tb.uut.state_reg"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "uart_rx_tb.uut.bit_index_reg"
+radix = "hex"
+
+[[row]]
+kind = "signal"
+path = "uart_rx_tb.uut.clk_count_reg"
+radix = "hex"
+
+[[row]]
+kind = "signal"
+path = "uart_rx_tb.uut.rx_err_reg"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "uart_rx_tb.uut.rx_data_sr"
+radix = "hex"

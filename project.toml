@@ -1,0 +1,34 @@
+[project]
+name = "uart_ethernet_bridge"
+standard = "2008"
+output_dir = "build"
+
+[[library]]
+name = "work"
+files = [
+    "rtl/*.vhd",
+    "verification/*.vhd",
+    "ip/*/*.vhd",
+]
+# Quartus instantiation templates: snippets, not compilable VHDL.
+exclude = ["ip/*/*_inst.vhd"]
+
+[[testbench]]
+top = "eth_crc32_tb"
+stop_time = "10 us"
+
+[[testbench]]
+top = "rgmii_rx_tb"
+stop_time = "2 us"
+
+[[testbench]]
+top = "uart_rx_tb"
+stop_time = "500 us"
+
+[[testbench]]
+top = "uart_to_rgmii_bridge_tb"
+stop_time = "250 us"
+
+[[testbench]]
+top = "uart_tx_tb"
+stop_time = "500 us"

@@ -1,0 +1,69 @@
+# Wave view layout (NVC Studio). Safe to edit or delete.
+version = 1
+
+[view]
+start_fs = -55041168.24921104
+fs_per_pixel = 550411.6824921104
+
+[cursors]
+primary = "687052494 fs"
+
+[[row]]
+kind = "signal"
+path = "eth_crc32_tb.dut.clk"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "eth_crc32_tb.dut.rst"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "eth_crc32_tb.dut.data_in"
+radix = "hex"
+
+[[row]]
+kind = "signal"
+path = "eth_crc32_tb.dut.data_valid"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "eth_crc32_tb.dut.crc_out"
+radix = "hex"
+
+[[row]]
+kind = "signal"
+path = "eth_crc32_tb.dut.crc_valid"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "eth_crc32_tb.dut.crc_reg"
+radix = "hex"
+
+[[row]]
+kind = "signal"
+path = "eth_crc32_tb.dut.data_valid_d1"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "eth_crc32_tb.dut.start_pkt"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "eth_crc32_tb.dut.end_pkt"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "eth_crc32_tb.dut.crc_out_reg"
+radix = "hex"
+
+[[row]]
+kind = "signal"
+path = "eth_crc32_tb.dut.crc_valid_reg"
+radix = "binary"

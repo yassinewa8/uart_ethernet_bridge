@@ -1,0 +1,64 @@
+# Wave view layout (NVC Studio). Safe to edit or delete.
+version = 1
+
+[view]
+start_fs = 6350712548.984392
+fs_per_pixel = 4967475.878071068
+
+[cursors]
+primary = "9395 ns"
+
+[[row]]
+kind = "signal"
+path = "uart_tx_tb.uut.clk"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "uart_tx_tb.uut.rst"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "uart_tx_tb.uut.uart_tx_data"
+radix = "hex"
+
+[[row]]
+kind = "signal"
+path = "uart_tx_tb.uut.uart_tx_start"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "uart_tx_tb.uut.uart_tx"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "uart_tx_tb.uut.uart_tx_busy"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "uart_tx_tb.uut.shift_reg"
+radix = "hex"
+
+[[row]]
+kind = "signal"
+path = "uart_tx_tb.uut.clk_count_reg"
+radix = "hex"
+
+[[row]]
+kind = "signal"
+path = "uart_tx_tb.uut.bit_count_reg"
+radix = "hex"
+
+[[row]]
+kind = "signal"
+path = "uart_tx_tb.uut.tx_line_reg"
+radix = "binary"
+
+[[row]]
+kind = "signal"
+path = "uart_tx_tb.uut.tx_busy_reg"
+radix = "binary"

@@ -1,0 +1,101 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 100C Model Setup 'clk_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 0.462
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Setup 'u_rgmii_rx|phase_shift_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 3.177
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Hold 'u_rgmii_rx|phase_shift_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 0.344
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Hold 'clk_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 0.417
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Minimum Pulse Width 'clk_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 1.290
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Minimum Pulse Width 'u_rgmii_rx|phase_shift_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 3.668
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Minimum Pulse Width 'rgmii_clk'
+Slack : 3.882
+TNS   : 0.000
+
+Type  : Slow 1200mV 100C Model Minimum Pulse Width 'clk'
+Slack : 4.876
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Setup 'clk_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 0.990
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Setup 'u_rgmii_rx|phase_shift_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 3.317
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Hold 'clk_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 0.343
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Hold 'u_rgmii_rx|phase_shift_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 0.345
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Minimum Pulse Width 'clk_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 1.351
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Minimum Pulse Width 'u_rgmii_rx|phase_shift_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 3.675
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Minimum Pulse Width 'rgmii_clk'
+Slack : 3.889
+TNS   : 0.000
+
+Type  : Slow 1200mV -40C Model Minimum Pulse Width 'clk'
+Slack : 4.883
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Setup 'clk_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 2.923
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Setup 'u_rgmii_rx|phase_shift_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 3.599
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Hold 'u_rgmii_rx|phase_shift_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 0.135
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Hold 'clk_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 0.179
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Minimum Pulse Width 'clk_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 2.227
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Minimum Pulse Width 'rgmii_clk'
+Slack : 3.621
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Minimum Pulse Width 'u_rgmii_rx|phase_shift_pll|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 3.722
+TNS   : 0.000
+
+Type  : Fast 1200mV -40C Model Minimum Pulse Width 'clk'
+Slack : 4.622
+TNS   : 0.000
+
+------------------------------------------------------------
